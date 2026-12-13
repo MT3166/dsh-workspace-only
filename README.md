@@ -37,7 +37,13 @@ test/               node:test，纯本地，不联网
 
 ## 启用
 
-作为 bundle 装进当前 profile（本机为 `desktop`）：
+作为 bundle 装进当前 profile（本机为 `desktop`），从 npm 拉取：
+
+```text
+plugin_manager install_bundle target=dsh-workspace-only@0.2.0
+```
+
+本地开发时改指目录：
 
 ```text
 plugin_manager install_bundle target=D:\XMT\99_Codebase\github\dsh-workspace-only
@@ -47,7 +53,7 @@ plugin_manager install_bundle target=D:\XMT\99_Codebase\github\dsh-workspace-onl
 只想试不落盘，可先跑测试：
 
 ```bash
-node --test test/          # 41 项，含符号链接、allowRoots、onRefusal: ask、模型失败回退
+node --test test/          # 48 项，含符号链接、allowRoots、onRefusal: ask、模型失败回退
 node --check index.js
 ```
 
