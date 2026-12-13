@@ -1,0 +1,41 @@
+{
+  "name": "dsh-workspace-only",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Workspace-only reads for DeepSeek Harness: refuses any tool call that reads a file or information outside the session workspace, with System One deciding the calls a path check cannot settle.",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "src",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test test/",
+    "check": "node --check index.js && node --check client.js && node --check src/scope.js && node --check src/command.js && node --check src/decide.js && node --check src/stats.js"
+  },
+  "engines": {
+    "node": ">=22",
+    "dsh": ">=0.2.1-rc.5"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  }
+}

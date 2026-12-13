@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Workspace-only",
+    "description": "Refuses every tool call that would read a file or a piece of information outside the session workspace, with System One judging the calls a path check cannot settle.",
+    "detail": "docs/DETAIL.md"
+  }
+}

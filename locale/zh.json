@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "工作区边界",
+    "description": "拦截所有会读取工作区以外的文件或信息的工具调用；路径检查说不清的调用交给 System One 判断。",
+    "detail": "docs/DETAIL.md"
+  }
+}

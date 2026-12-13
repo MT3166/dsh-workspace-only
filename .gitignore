@@ -1,0 +1,8 @@
+# local scratch and tool output
+.dsh-tmp/
+.impeccable/
+scratch/
+
+# dependencies / logs
+node_modules/
+*.log
