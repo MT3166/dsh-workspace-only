@@ -100,3 +100,7 @@ node --check index.js
 - 命令扫描不是 shell：引号、变量、别名、脚本内部不解析，拿不准的落到 System One。
 - 环境变量能识别但不阻断（交给模型判）。
 - 拦的是信息进入上下文；要进程级隔离仍需叠加 `workspace-write` 沙箱。
+
+## License
+
+MIT © 2026 MT3166

@@ -3,6 +3,7 @@
   "version": "0.2.0",
   "private": true,
   "description": "Workspace-only reads for DeepSeek Harness: refuses any tool call that reads a file or information outside the session workspace, with System One deciding the calls a path check cannot settle.",
+  "license": "MIT",
   "type": "module",
   "main": "index.js",
   "exports": {
