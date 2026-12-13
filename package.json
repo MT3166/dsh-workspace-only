@@ -1,9 +1,28 @@
 {
   "name": "dsh-workspace-only",
   "version": "0.2.0",
-  "private": true,
   "description": "Workspace-only reads for DeepSeek Harness: refuses any tool call that reads a file or information outside the session workspace, with System One deciding the calls a path check cannot settle.",
   "license": "MIT",
+  "author": "MT3166",
+  "homepage": "https://github.com/MT3166/dsh-workspace-only#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MT3166/dsh-workspace-only.git"
+  },
+  "bugs": {
+    "url": "https://github.com/MT3166/dsh-workspace-only/issues"
+  },
+  "keywords": [
+    "deepseek",
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "dsh-bundle",
+    "access-control",
+    "system-one",
+    "workspace-guard",
+    "sandbox"
+  ],
   "type": "module",
   "main": "index.js",
   "exports": {
@@ -20,6 +39,7 @@
     "locale/*.json",
     "docs",
     "icon.svg",
+    "LICENSE",
     "README.md"
   ],
   "scripts": {
